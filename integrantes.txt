@@ -1,5 +1,1 @@
-INTEGRANTES DEL EXAMEN TRANSVERSAL:
-
--JANICE PEREIRA URIBE :D
-
-Esta línea existe para que GIT identifique la modificación del archivo.
+Esta es una nueva línea para que GIT reconozca los cambios
